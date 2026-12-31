@@ -90,8 +90,6 @@ To run the tests, use `cargo test` inside `rust/` and `web/`.
 - Spotify's API does not offer friends' listening activity or an artist's top songs.
 - The Android app has been tested mostly with a mock server, not on many phones.
 
-## Credits
-
-Idea, features and design direction by Palimo Prayoga. The code was written with the help of AI.
+## Disclaimer
 
 Alunify is an independent hobby project. It is not made, endorsed or supported by Spotify. Spotify is a trademark of Spotify AB.
