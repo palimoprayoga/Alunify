@@ -1,0 +1,8 @@
+target/
+build/
+__pycache__/
+*.keystore
+signing-password.txt
+*.apk
+*.exe
+.DS_Store

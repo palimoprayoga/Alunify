@@ -1,0 +1,25 @@
+[package]
+name = "alun-mobile"
+version = "0.1.0"
+edition = "2021"
+description = "Penghubung inti Alunify dengan aplikasi Android"
+
+[lib]
+name = "alun"
+crate-type = ["cdylib"]
+
+[features]
+mock = ["alun-web/mock"]
+
+[dependencies]
+alun_core = { path = "../rust" }
+alun-web = { path = "../web" }
+jni = "0.21"
+serde_json = "1"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"

@@ -1,0 +1,28 @@
+[package]
+name = "alun-web"
+version = "0.1.0"
+edition = "2021"
+description = "Versi uji Alunify: berjalan di PC sendiri dan dibuka lewat browser"
+
+[lib]
+name = "alun_web"
+path = "src/lib.rs"
+
+[[bin]]
+name = "alun"
+path = "src/main.rs"
+
+[features]
+# Hanya untuk pengujian: mengarahkan ke server tiruan.
+mock = []
+
+[dependencies]
+alun_core = { path = "../rust" }
+serde_json = "1"
+tiny_http = "0.12"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true
