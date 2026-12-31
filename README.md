@@ -22,6 +22,28 @@ Alunify signs in through Spotify's official login and plays through Spotify's of
 
 The songs, artists and covers in these pictures are made-up demo data.
 
+## Install on Android
+
+**[Download Alunify.apk](https://github.com/palimoprayoga/Alunify/releases/download/v0.5.0/Alunify.apk)** (version 0.5.0, about 1 MB)
+
+You need:
+
+- Android 10 or newer on a 64-bit ARM phone
+- A Spotify Premium account
+- Access to the Spotify developer app behind this build. It allows at most 5 users, and signing in will not work for an account that has not been added. To use your own, follow [Build it yourself](#build-it-yourself).
+
+Steps:
+
+1. Open the download link above on your phone.
+2. Tap the downloaded `Alunify.apk`. If Android says it cannot install unknown apps, open the settings it offers, allow your browser or file manager, then go back.
+3. Tap **Install**. Google Play Protect may show a warning, because this app does not come from the Play Store.
+4. Open Alunify and tap **Sign in with Spotify**. Spotify's own login page opens in your browser.
+5. Approve the request, then tap **Back to Alunify**.
+
+To update, install the newer APK over the old one. Do not uninstall first, because that signs you out and removes your pins and search history.
+
+This is an early test version. If something does not work, please [open an issue](https://github.com/palimoprayoga/Alunify/issues) with your phone model and Android version. All versions are on the [Releases page](https://github.com/palimoprayoga/Alunify/releases).
+
 ## Features
 
 - Browse playlists, liked songs, albums and artist pages
@@ -44,7 +66,7 @@ The songs, artists and covers in these pictures are made-up demo data.
 
 On Android the sign-in is stored encrypted with a key from the Android Keystore, and the local server only answers requests that carry a random key made at launch. On Windows the sign-in is kept in memory only.
 
-## Run it
+## Build it yourself
 
 You need Rust and a Spotify Premium account.
 
